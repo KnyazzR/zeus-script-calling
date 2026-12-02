@@ -10,7 +10,7 @@ fi
 source "$CONFIG_FILE"
 
 # 2. Настройки гарантированной доставки
-TIMEOUT_SEC=0.12          # 120 мс (жесткий лимит)
+TIMEOUT_SEC=12          # 120 с (жесткий лимит)
 MAX_RETRIES=3             # Количество попыток
 FAILED_QUEUE="failed_requests.log"  # Очередь на повторную отправку
 SUCCESS_LOG="success.log"           # Журнал успешных доставок
